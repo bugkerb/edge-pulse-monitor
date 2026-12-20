@@ -38,7 +38,7 @@ TIMEOUT_MS = "8000"
 Need **multi-URL cron diffing**, **HTML CSS-selector & JSON path change alerts**, **SSL certificate expiry warnings**, and **Telegram / Discord / Slack / Signed Webhook notifications**?
 
 - Try the Live Edge Inspector & Webhook Tester: **https://edge-pulse-saas.pages.dev**
-- Get **EdgePulse Pro ($29 LTD)**: **https://bugkerb.gumroad.com/**
+- Get **EdgePulse Pro ($29 LTD)**: **https://bugkerb.gumroad.com/l/edge-pulse-pro** ([Direct Checkout](https://gumroad.com/checkout?product=zsktd&quantity=1))
 
 ## License
 
