@@ -1,0 +1,11 @@
+name = "edge-pulse-monitor"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+MONITOR_URL = "https://example.com"
+EXPECTED_STATUS = "200"
+TIMEOUT_MS = "8000"
+
+[triggers]
+crons = ["*/5 * * * *"]

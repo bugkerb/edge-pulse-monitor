@@ -1,0 +1,19 @@
+{
+  "name": "edge-pulse-monitor",
+  "version": "1.0.0",
+  "description": "Free open-core serverless uptime monitor running on Cloudflare Workers ($0/mo free tier).",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "uptime-monitor",
+    "serverless",
+    "monitoring",
+    "health-check"
+  ],
+  "license": "MIT"
+}
